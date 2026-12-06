@@ -61,6 +61,11 @@ Raw research, not conclusions. Quotes are PaidHR's own words, exact. Source tags
 - Compliance posts name the filings: "Pension, PAYE, NHF, NSITF" and "No missed deadlines. No portal-hopping. No compliance stress." [S7]
 - Offer posts: "December payroll? We've got you." [S7]
 - CEO voice on LinkedIn is first person and builder-style: "Happy to finally share that our new, rebuilt hiring module is live. It's called PaidHiring". [S7]
+- CEO long-form posts open with a plain announcement, then a "Why does this matter?" section with cited stats: "Big launch at the office today!" [S9]
+- CEO closing lines are principle statements: "Inclusive work infrastructure is not about building more apps. It is about removing the reasons people get left out." [S9]
+- CEO call to action is personal: "If you lead a frontline or distributed workforce in Nigeria, Ghana or Kenya, I'm happy to chat." [S9]
+- LinkedIn tagline: "One platform HRMS for fast-growing African enterprises and employee financial wellness." [S10]
+- CEO on positioning (Techpoint): "We’re primarily an HR tech company that has just figured out how to connect our work to what solves the everyday problem of people on our platform." [S11]
 - Spelling: British ("organisation", "customisable"), Naira with the ₦ symbol and "N" interchangeably (₦ on home, "N30b+" on About). [S1], [S2]
 
 INFERRED patterns:
@@ -85,3 +90,6 @@ INFERRED patterns:
 | S6 | https://www.paidhr.com/platform/payroll/ , /platform/statutory-remittance , /platform/paidhiring , /platform/employee-benefits , /earned-wage-access-pade/employers , /employees-loan-marketplace , /information-security-policy | 2026-12-06 |
 | S7 | PaidHR and CEO LinkedIn posts via treg call harvestapi.linkedin.company.posts (50 posts, 2026-08-17 to 2026-12-02) | 2026-12-06 |
 | S8 | https://www.paidhr.com/blog/ (headline list) | 2026-12-06 |
+| S9 | CEO LinkedIn post 2026-10-19 via treg call harvestapi.linkedin.user.posts (profile seye-bandele-9550573b) | 2026-12-06 |
+| S10 | LinkedIn company profile via treg call harvestapi.linkedin.company.profile | 2026-12-06 |
+| S11 | https://techpoint.africa/news/paidhr-seed-funding/ | 2026-12-06 |

@@ -1,14 +1,14 @@
 # PaidHR GTM Context OS
 
 ## Company
-TODO: one line on PaidHR (paidhr.com), to fill in after research, with a source.
+PaidHR (paidhr.com) is a Lagos-based HR and payroll platform for African employers, covering payroll, statutory remittance, HRIS, performance, cross-border payroll and earned wage access (source: context/docs/research/company.md).
 
 ## How this folder works
-- `context/icp/`: ideal customer profiles and segments. Read before targeting, scoring or writing to any audience.
-- `context/positioning/`: positioning, category and competitor framing. Read before writing any message or pitch.
-- `context/messaging/`: value props, proof points, tone and approved claims. Read before drafting any copy.
-- `context/brand-kit/`: logos, colors, fonts, voice rules. Read before producing anything visual or branded.
-- `context/docs/research/`: raw research notes with source links. Read when you need a company fact or its citation.
+- `context/icp/`: ideal customer profiles and segments. Read before targeting, scoring or writing to any audience. Files: `icp.md`, `personas.md`.
+- `context/positioning/`: positioning, category and competitor framing. Read before writing any message or pitch. Files: `positioning.md`, `value-proposition.md`, `competitors.md`.
+- `context/messaging/`: value props, proof points, tone and approved claims. Read before drafting any copy. Files: `messaging.md`, `facts.md` (only source of names and numbers).
+- `context/brand-kit/`: logos, colors, fonts, voice rules. Read before producing anything visual or branded. File: `brand.md`.
+- `context/docs/research/`: raw research notes with source links. Read when you need a company fact or its citation. Also `context/docs/case-studies.md` for customer stories.
 - `knowledge-base/playbooks/`: repeatable GTM workflows and specs. Read before running or building a workflow.
 - `knowledge-base/learnings/`: what worked and what did not. Read before repeating or changing an approach.
 - `inspiration/`: ads and examples to learn from, with source links. Read before writing copy or designing a campaign.

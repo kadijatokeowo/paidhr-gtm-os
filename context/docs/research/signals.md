@@ -18,7 +18,7 @@ What to look for (INFERRED from PaidHR's own ICP statements):
 - Rapid headcount growth into PaidHR's plan bands: Standard "20 - 100" employees and Enterprise "100+". [S3]
 - Hiring across several African countries, which fits PaidHR's cross-border and multi-entity claims. [S4]
 
-Public evidence of the pattern on PaidHR itself: PaidHR is hiring an Account Executive in Lagos (posted 2026-08-08) and a Brand & Content Intern in Lekki (posted 2026-01-23). That is a signal about PaidHR, not about its buyers. [S5]
+Public evidence of the pattern on PaidHR itself: PaidHR is hiring an Account Executive in Lagos (posted 2026-08-08) and a Brand & Content Intern in Lekki (posted 2026-01-23). The CEO posted on 2026-10-02: "Hiring sales executives across senior and junior positions at the organization." That is a signal about PaidHR, not about its buyers. LinkedIn shows 69 employees. [S5], [S12]
 
 ## 3. Funding signals
 
@@ -34,6 +34,7 @@ Public evidence of the pattern on PaidHR itself: PaidHR is hiring an Account Exe
 ## 5. Expansion signals
 
 - PaidHR claims cross-border payroll in "45+" to "49" currencies. [S4]
+- Ghana is a new market: WhatsApp and USSD access launched across Nigeria, Ghana and Kenya on 2026-10-19. Frontline and distributed workforces in those countries are the stated target ("I'm happy to chat"). [S12]
 - A company announcing new country offices, EOR use, or contractors abroad matches the cross-border pitch. INFERRED.
 - Competitor pull: Workpay sells EOR and payroll in 54 African countries, so firms comparing EOR options are in market. [S7]
 
@@ -83,3 +84,4 @@ Review sites (G2, Capterra): no Treg tool exists and direct fetches returned 403
 | S9 | PaidHR LinkedIn posts via treg call harvestapi.linkedin.company.posts (50 posts, 2026-08-17 to 2026-12-02) | 2026-12-06 |
 | S10 | https://www.vanguardngr.com/2026/06/adopt-payroll-tech-or-risk-stagnation-expert-warns-nigerian-smes/amp/ (search excerpt) | 2026-12-06 |
 | S11 | TechCabal post about PaidHR's report, posted 2026-10-12, via the same LinkedIn call | 2026-12-06 |
+| S12 | CEO LinkedIn posts via treg call harvestapi.linkedin.user.posts (2026-10-02, 2026-10-19) and company profile via harvestapi.linkedin.company.profile | 2026-12-06 |

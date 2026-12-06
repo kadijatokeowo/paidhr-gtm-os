@@ -59,6 +59,8 @@ Why this matters for PaidHR (INFERRED): payroll teams must rebuild PAYE tables, 
 - Vanguard, June 2026: an expert warns SMEs to adopt payroll technology or "risk stagnation"; Every27's founder says too many businesses cling to manual payroll. Vendor-quoted, not a survey. [S11]
 - LeadstackHR launched a free HR platform in June 2026, which shows free alternatives entering the market. [S11]
 - PaidHR's own data: median monthly gross salary of ₦217,000 ($163) across 25,000 workers and 400 employers, July 2026 snapshot (TechCabal summary of PaidHR's PaidRight report, posted on LinkedIn 2026-10-12). This is PaidHR's data, not independent. [S12]
+- PaidRight report (PaidHR's own page): sample "25,000+" payroll records across "400+ employers in Nigeria"; median monthly salary "₦217,000"; "46 / 100" workers earn "Under ₦200,000"; gender pay gap "₦0.81" per ₦1 earned by men; "+47%" pay growth in the first five years. The page gives no method beyond "real payroll". [S13]
+- Mobile and cost-of-living context cited by the CEO (2026-10-19), not checked at source: "Nigeria has 195 million active mobile lines (NCC, July 2026)"; WhatsApp "installed on 95% of Nigerian smartphones" (Orange/KPMG, 2026); "more than a third of mobile subscribers are still on 2G"; headline inflation "14.63%" and food inflation "19.59%" (NBS, September 2026). [S14]
 - Employee engagement: PaidHR's CEO cites Gallup State of the Global Workplace 2026: global engagement "fell to 20% in 2025", Sub-Saharan Africa "19%". Quoted by the CEO on LinkedIn, not checked at Gallup. [S12]
 - Currency volatility and emigration are cited as pay pressures (search summary). Pan-African HR tech market size and independent analyst forecasts: Not found.
 
@@ -80,3 +82,5 @@ Why this matters for PaidHR (INFERRED): payroll teams must rebuild PAYE tables, 
 | S12 | PaidHR and CEO LinkedIn posts via treg harvestapi.linkedin.company.posts (TechCabal post 2026-10-12; CEO post 2026-10-26) | 2026-12-06 |
 
 The PwC Nigeria tax reform PDF returned HTTP 403 and was not read.
+| S13 | https://report.paidhr.com/paidright2026 (reached via https://lnkd.in/dGUTwssa) | 2026-12-06 |
+| S14 | CEO LinkedIn post 2026-10-19 via treg call harvestapi.linkedin.user.posts | 2026-12-06 |

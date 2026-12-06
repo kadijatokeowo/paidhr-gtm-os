@@ -54,6 +54,7 @@ Raw research, not conclusions. Source tags [S#] map to the table at the bottom. 
 - Zeeh: looks like financial data infrastructure, not an HR competitor (search summary).
 - Techpoint (2025/2026) names PaidHR, SeamlessHR and Workpay together as indigenous HR tech, and says converting SMEs off Excel to paid software "remains a significant uphill battle" (search-result excerpt, article not read). [S11]
 - Free spreadsheets (Excel) are a competitor per the Techpoint excerpt above. [S11]
+- Techpoint (2025-06-23) names Deel as a competitor of PaidHR and quotes the CEO: "We’re primarily an HR tech company that has just figured out how to connect our work to what solves the everyday problem of people on our platform." [S13]
 
 ## How each positions itself, side by side
 
@@ -81,3 +82,4 @@ Raw research, not conclusions. Source tags [S#] map to the table at the bottom. 
 | S10 | https://payspace.com/blog/nigeria-tax-reform-2026 (published 2025-11-19) | 2026-12-06 |
 | S11 | Search-result summaries only: https://www.thisdaylive.com/2026/06/19/leadstackhr-launches-free-hr-platform-to-end-nigerias-payroll-spreadsheet-crisis/ , https://techpoint.africa/news/paidhr-seed-funding/ | 2026-12-06 |
 | S12 | Search-result summary only: Deel acquisition of PaySpace, via web search "HR payroll software Nigeria competitors Africa" | 2026-12-06 |
+| S13 | https://techpoint.africa/news/paidhr-seed-funding/ | 2026-12-06 |
