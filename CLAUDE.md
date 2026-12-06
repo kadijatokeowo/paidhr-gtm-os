@@ -33,3 +33,26 @@ TODO: one line on PaidHR (paidhr.com), to fill in after research, with a source.
 - **treg** (CLI, `./tools/bin/treg`): paid data lookups. Check the price before every call. Run with `TREG_CONFIG=.treg/config.json` (set in `.claude/settings.local.json`). Never commit `.treg/` or tokens.
 - **Miro** (MCP, plugin `miro@miro-ai`): diagrams and boards. Connected.
 - **Notion** (MCP, `.mcp.json`): where finished docs are published. GitHub stays the source of truth. Ask before publishing. Added, but approve it and sign in with `/mcp` before first use.
+
+## Skills
+Project skills in `.claude/skills/`. Run the one that matches the task. Many name Clay, EmailBison, Instantly or PlusVibe, which are not set up here yet.
+- `signal-matrix`: build ICP and signal matrices by segment.
+- `campaign-strategy`: generate 15-25 outbound campaign ideas.
+- `build-workflow-spec`: turn one idea into an approved workflow spec.
+- `campaign-copy`: write cold email and DM copy from an approved spec.
+- `campaign-qa`: QA a table or campaign against its spec.
+- `campaign-contract`: write the Clay build sheet for a campaign.
+- `clay-build-plan`: step-by-step Clay build guide and flow diagram.
+- `design-clay-table-json`: write the Clay table JSON from a contract.
+- `import-clay-table`: import a table into Clay and test it (spends credits).
+- `build-clay`: build or audit a Clay outbound workbook.
+- `prompt-builder`: build reusable per-row AI prompts.
+- `save-clay-schema`: save an approved table to the local registry.
+- `export-tables`: export Clay tables to CSV.
+- `calculate-costs`: report spend on one Clay table.
+- `workspace-cost-audit`: report a month of Clay workspace spend.
+- `inbox-placement-test`: test cold email inbox placement (builds real campaigns).
+- `miro-gtm-flowchart`: draw a GTM system as a Miro flowchart.
+- `agent-browser`: drive a browser to click, fill forms and scrape.
+- `crawl4ai`: crawl sites to Markdown, free and local.
+- `treg`: paid data lookups through Treg.
