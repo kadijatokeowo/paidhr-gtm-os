@@ -30,3 +30,6 @@ TODO: one line on PaidHR (paidhr.com), to fill in after research, with a source.
 - Log every change in this week's work log.
 
 ## Tools
+- **treg** (CLI, `./tools/bin/treg`): paid data lookups. Check the price before every call. Run with `TREG_CONFIG=.treg/config.json` (set in `.claude/settings.local.json`). Never commit `.treg/` or tokens.
+- **Miro** (MCP, plugin `miro@miro-ai`): diagrams and boards. Connected.
+- **Notion** (MCP, `.mcp.json`): where finished docs are published. GitHub stays the source of truth. Ask before publishing. Added, but approve it and sign in with `/mcp` before first use.
