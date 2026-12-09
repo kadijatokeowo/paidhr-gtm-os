@@ -4,7 +4,7 @@
 PaidHR (paidhr.com) is a Lagos-based HR and payroll platform for African employers, covering payroll, statutory remittance, HRIS, performance, cross-border payroll and earned wage access (source: context/docs/research/company.md).
 
 ## How this folder works
-- `context/icp/`: ideal customer profiles and segments. Read before targeting, scoring or writing to any audience. Files: `icp.md`, `personas.md`.
+- `context/icp/`: ideal customer profiles and segments. Read before targeting, scoring or writing to any audience. Files: `icp.md`, `personas.md`, `signal-matrix.md` (segments, scored signals, tracker; `signal-matrix.html` is a readable view).
 - `context/positioning/`: positioning, category and competitor framing. Read before writing any message or pitch. Files: `positioning.md`, `value-proposition.md`, `competitors.md`.
 - `context/messaging/`: value props, proof points, tone and approved claims. Read before drafting any copy. Files: `messaging.md`, `facts.md` (only source of names and numbers).
 - `context/brand-kit/`: logos, colors, fonts, voice rules. Read before producing anything visual or branded. File: `brand.md`.
